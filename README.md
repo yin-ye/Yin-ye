@@ -18,15 +18,6 @@ I'm a software engineer in London. I build **GPU-accelerated video and vision sy
 | [**cuda-stereo-occupancy**](https://github.com/yin-ye/cuda-stereo-occupancy) | Stereo depth and a bird's-eye occupancy grid from scratch in CUDA: census transform, 8-path Semi-Global Matching (one warp per path), left-right check, reprojection. Bit-exact against a CPU reference and evaluated on KITTI 2015. |
 | [**weed-robot**](https://github.com/yin-ye/weed-robot) | A weeding robot built with rospy and simulated in Gazebo. |
 
-### Experience
-
-| | |
-|---|---|
-| **2024 – now** | Integration / Software Engineer: video codecs, FFmpeg, GStreamer, CUDA, CI |
-| **2023 – 2024** | Visualisation and debugging tools for motion-control robotics (Qt/QML, React) |
-| **2022 – 2023** | Robotics software: wind-turbine and construction-site robots, battery-sorting system (C++, Python, networking, motor control) |
-| **2021 – 2022** | Agricultural robotic manipulation: grape-cluster harvesting, Gazebo simulation |
-
 ### Toolbox
 
 - **Languages:** C · C++ · Python · CUDA
