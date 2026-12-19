@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250" role="img">
+<defs></defs>
+<rect x="1" y="1" width="1198" height="248" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="44" y="78" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="34" fill="#1e293b" font-weight="800" text-anchor="start" xml:space="preserve">Onyinye Chukwuma</text>
+<text x="44" y="112" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#64748b" font-weight="500" text-anchor="start" xml:space="preserve">Software engineer · GPU video pipelines · computer vision · robotics software</text>
+<rect x="44" y="140" width="356" height="86" rx="12" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5" opacity="1"/>
+<text x="62" y="166" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#065f46" font-weight="700" text-anchor="start" xml:space="preserve">GPU &amp; video</text>
+<rect x="62" y="180" width="45.6" height="26" rx="13" fill="#ffffff" stroke="#10b981" stroke-width="1" opacity="1"/>
+<text x="84.8" y="198" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#065f46" font-weight="500" text-anchor="middle" xml:space="preserve">CUDA</text>
+<rect x="113.6" y="180" width="73.2" height="26" rx="13" fill="#ffffff" stroke="#10b981" stroke-width="1" opacity="1"/>
+<text x="150.2" y="198" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#065f46" font-weight="500" text-anchor="middle" xml:space="preserve">TensorRT</text>
+<rect x="192.8" y="180" width="107.7" height="26" rx="13" fill="#ffffff" stroke="#10b981" stroke-width="1" opacity="1"/>
+<text x="246.65" y="198" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#065f46" font-weight="500" text-anchor="middle" xml:space="preserve">NVDEC / NVENC</text>
+<rect x="306.5" y="180" width="59.400000000000006" height="26" rx="13" fill="#ffffff" stroke="#10b981" stroke-width="1" opacity="1"/>
+<text x="336.2" y="198" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#065f46" font-weight="500" text-anchor="middle" xml:space="preserve">FFmpeg</text>
+<rect x="420" y="140" width="356" height="86" rx="12" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="1.5" opacity="1"/>
+<text x="438" y="166" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#4c1d95" font-weight="700" text-anchor="start" xml:space="preserve">Computer vision</text>
+<rect x="438" y="180" width="100.80000000000001" height="26" rx="13" fill="#ffffff" stroke="#8b5cf6" stroke-width="1" opacity="1"/>
+<text x="488.4" y="198" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4c1d95" font-weight="500" text-anchor="middle" xml:space="preserve">stereo depth</text>
+<rect x="544.8" y="180" width="80.1" height="26" rx="13" fill="#ffffff" stroke="#8b5cf6" stroke-width="1" opacity="1"/>
+<text x="584.8499999999999" y="198" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4c1d95" font-weight="500" text-anchor="middle" xml:space="preserve">detection</text>
+<rect x="630.9" y="180" width="107.7" height="26" rx="13" fill="#ffffff" stroke="#8b5cf6" stroke-width="1" opacity="1"/>
+<text x="684.75" y="198" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#4c1d95" font-weight="500" text-anchor="middle" xml:space="preserve">depth cameras</text>
+<rect x="796" y="140" width="356" height="86" rx="12" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" opacity="1"/>
+<text x="814" y="166" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1e3a8a" font-weight="700" text-anchor="start" xml:space="preserve">Robotics software</text>
+<rect x="814" y="180" width="100.80000000000001" height="26" rx="13" fill="#ffffff" stroke="#3b82f6" stroke-width="1" opacity="1"/>
+<text x="864.4" y="198" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1e3a8a" font-weight="500" text-anchor="middle" xml:space="preserve">manipulation</text>
+<rect x="920.8" y="180" width="100.80000000000001" height="26" rx="13" fill="#ffffff" stroke="#3b82f6" stroke-width="1" opacity="1"/>
+<text x="971.1999999999999" y="198" font-family="Inter, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#1e3a8a" font-weight="500" text-anchor="middle" xml:space="preserve">ROS / Gazebo</text>
+</svg>
