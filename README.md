@@ -6,7 +6,7 @@ I'm a software engineer in London. I build **GPU-accelerated video and vision sy
 
 ### What I do
 
-- **GPU video pipelines.** At [V-Nova](https://www.v-nova.com) I integrate video codecs (LCEVC, VC-6) into FFmpeg, GStreamer, PyAV and TorchCodec, including CUDA paths. I led the migration of our FFmpeg integration to FFmpeg 8 and built the Jenkins pipelines that build, test and publish our codec libraries on Linux, macOS and Windows.
+- **GPU video pipelines.** I integrate video codecs (LCEVC, VC-6) into FFmpeg, GStreamer, PyAV and TorchCodec, including CUDA paths. I led a migration of an FFmpeg integration to FFmpeg 8 and built Jenkins pipelines that build, test and publish codec libraries on Linux, macOS and Windows.
 - **Computer vision.** Stereo depth, detection and segmentation, with depth cameras and LiDAR in robotic systems.
 - **Robotics software.** Grape-harvesting manipulation with two 6-DOF arms (simulated in Gazebo), robots for wind turbines and construction sites, a networked battery-sorting robot, and Qt/QML and React tools for visualising and debugging motion-control rigs.
 
@@ -22,10 +22,10 @@ I'm a software engineer in London. I build **GPU-accelerated video and vision sy
 
 | | |
 |---|---|
-| **V-Nova** · 2024 – now | Integration / Software Engineer: video codecs, FFmpeg, GStreamer, CUDA, CI |
-| **Mark Roberts Motion Control** · 2023 – 2024 | Visualisation and debugging tools for motion-control robotics (Qt/QML, React) |
-| **Innvotek** · 2022 – 2023 | Robotics software: wind-turbine and construction-site robots, battery-sorting system (C++, Python, networking, motor control) |
-| **Wootzano** · 2021 – 2022 | Agricultural robotic manipulation: grape-cluster harvesting, Gazebo simulation |
+| **2024 – now** | Integration / Software Engineer: video codecs, FFmpeg, GStreamer, CUDA, CI |
+| **2023 – 2024** | Visualisation and debugging tools for motion-control robotics (Qt/QML, React) |
+| **2022 – 2023** | Robotics software: wind-turbine and construction-site robots, battery-sorting system (C++, Python, networking, motor control) |
+| **2021 – 2022** | Agricultural robotic manipulation: grape-cluster harvesting, Gazebo simulation |
 
 ### Toolbox
 
